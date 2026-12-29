@@ -1,0 +1,14 @@
+[project]
+name = "orjson"
+version = "4.0.0"
+description = "A trivial patch that replaces the orjson package in chromadb with implementation from the stdlib"
+readme = "README.md"
+authors = [
+    { name = "Kirill_Lekhov", email = "Kirill.Lekhov@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
